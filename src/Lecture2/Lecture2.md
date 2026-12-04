@@ -8,7 +8,7 @@
 
 
 ***  Entry Point Method
-    -Meaning of Public  Static void main (String[] args)
+    -Meaning of Public Static void main (String[] args)
     - we can overload main method in java
     - we can define main method per class but only one main can be considered as entry point method in java
     -If suitable main method is not available inside class then compiler do not generate error but JVM generate error

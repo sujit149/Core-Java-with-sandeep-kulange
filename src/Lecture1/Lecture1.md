@@ -55,7 +55,7 @@
                  3] Thick Client => Desktop application
         - A machine on which we deploy/ install client program
 
-        - server: It is server ehich provide service to client
+        - server: It is server which provide service to client
                 1] web server : apache tomcat
                 2] application Server: apache TomEE, ,Glassfish, Jboss , webLogic
                 3] A machine on which we deploy / install server program

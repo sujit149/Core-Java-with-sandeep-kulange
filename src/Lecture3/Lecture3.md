@@ -17,14 +17,14 @@
                * Syntax of Java is simpler that syntax of c and c++
                   1] No need to include header file
                   2] Do not support structure and union. But it supports enum
-                  3] Do not support deafult argument 
-                  4] do not support constructor member initialiser list
+                  3] Do not support default argument 
+                  4] do not support constructor member initializer list
                   5] do not support delete operator and destructor
-                  6] do not support frienf function and friend class
+                  6] do not support friend function and friend class
                   7] Do not support copy constructor and operator overloading
                   8] Do not support private and protected mode of inheritance 
-                  9]Do not support multi-class inheritance in other words , it does not support multiplr implementation inheritance
-                  10] we acnot declare global variable and function
+                  9]Do not support multi-class inheritance in other words , it does not support multiple implementation inheritance
+                  10] we can not declare global variable and function
                   11] do not support pointer
 
     2] Java is a object oriented programming language
@@ -51,8 +51,8 @@
    3] Architecture Neutral: 
     - CPU Architectures : X86, X64, ARM, POWER PC , SPARK , ALPHA etc.
     - Java compiler convert java source code into byte code
-    - Native CPU cannot execute bytecode direcltly
-    - Execution engine of JVM converts bytecode inot native code
+    - Native CPU cannot execute bytecode directly
+    - Execution engine of JVM converts bytecode into native code
     - .class file contains bytecode which is CPU neutral code makes Java architecture neutral
     - Since Java is architecture neutral, java developer need not to worry about underlying hardware and operating system
 
@@ -62,7 +62,7 @@
             - Term portable is related to executable 
             - Java is portable beacuse Java is archittecture neutral
             - Size of data types on all platform is constant / same
-            - Sice java is portable it does not support sizeOfOperator
+            - Since java is portable it does not support sizeOfOperator
     
     5] Java is Robust programming language
             - Java is architecture neutral
@@ -70,7 +70,7 @@
             - Java's memory mangement as garbage collector automatically do clearing of memory work
             - exception handling (As java provides the exception handling
             
-    6] Java is Multithreaded Progtramming language
+    6] Java is Multithreaded Programming language
 
              - JVM is responsible for managing exceution of java application
              - Threads : light weight process or sub process is called thread
@@ -80,13 +80,13 @@
                 1] It is user thread / non demon thread
                 2] It is responsible for invoking main method
              - garbage collector / Finalizer 
-                1] It is demon thread/ backgroung thread
+                1] It is demon thread/ background thread
                 2] it is responsible for deallocating memory of unused objects
 
 
 
 *** Scanner Demo/ for user Inputs
-        - Scanner is a final class decalred in java.util package
+        - Scanner is a final class declared in java.util package
         - we need to create an object of scanner before using it
            java.util.Scanner sc = new java.util.Scanner(System.in);
 
@@ -95,7 +95,7 @@
           Scanner sc = new Scanner (System.in);
 
 
-        - we need to use the methods defined in scnner class to use various data types or take input from various data types
+        - we need to use the methods defined in scanner class to use various data types or take input from various data types
 
         - methods: 
              1] public String nextLine()
@@ -127,8 +127,13 @@
          * If we want to create instance of a class then we should use new operator
          * we can create object or instance using the new keyword also object get memory on heap section
          * Non static field get space once per instance according to order of declaration
-         * In java all instance are anonymous
-         * If we want to perform operation on instance then it is necessary to create object reference / reference
+         * Instance without reference is called anonymous instance
+         * If we want to give controlled access to the filed then we should declare field private and give access to it using method.
+
+
+3 Lecture done 
+
+
 
 
     
